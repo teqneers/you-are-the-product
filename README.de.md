@@ -13,6 +13,7 @@
   <a href="README.md">English</a> ·
   <a href="#installieren">Installieren</a> ·
   <a href="#für-lehrkräfte-eine-10-minuten-übung">Für Lehrkräfte</a> ·
+  <a href="https://github.com/teqneers/you-are-the-product/discussions">Diskussionen</a> ·
   <a href="https://teqneers.github.io/you-are-the-product/PRIVACY.html#deutsch">Datenschutz</a>
 </p>
 
@@ -220,4 +221,5 @@ Handvoll Firmen fast jede besuchte Seite miteinander verbindet.
   [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Alle Datenquellen und ihre Lizenzen
   stehen in [docs/DEVELOPMENT.md](docs/DEVELOPMENT.md#data-sources-and-licences).
 - Inspiriert von Mozillas Lightbeam.
+- Fragen, Ideen und Erfahrungen aus dem Unterricht: [Diskussionen](https://github.com/teqneers/you-are-the-product/discussions), gern auf Deutsch. Fehler: [Issues](https://github.com/teqneers/you-are-the-product/issues).
 - Kontakt: [you-are-the-product@teqneers.de](mailto:you-are-the-product@teqneers.de)
