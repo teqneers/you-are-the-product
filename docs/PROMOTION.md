@@ -139,6 +139,14 @@ English version for international outlets (The Markup, EFF Deeplinks, Ars Techni
 
 Each list has its own contribution rules (`CONTRIBUTING.md`); read them before opening a pull request.
 
+**Not yet (checked 2026-12-02).** Both lists only take mature projects, and this repository started on
+2026-11-03:
+
+- pluja/awesome-privacy wants at least 6 months of steady work and a real user base. Earliest: **May 2027**.
+- Lissy93/awesome-privacy wants the first stable release to be older than 4 months, and the entry and the PR
+  text written by a person, not generated. Earliest: **March 2027**; write the text yourself, the draft below
+  is only a starting point.
+
 **[pluja/awesome-privacy](https://github.com/pluja/awesome-privacy)**, section "Browser Addons", a new
 sub-heading or "Useful Tools" (it is not an anti-tracking blocker):
 
