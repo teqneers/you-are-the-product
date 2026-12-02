@@ -135,6 +135,36 @@ except the screenshot (or a link to it). Contact addresses are on each site's im
 
 English version for international outlets (The Markup, EFF Deeplinks, Ars Technica, The Verge) on request.
 
+### Media education (klicksafe, Landesmedienzentrum)
+
+These institutions do not report news. They collect material for teachers: newsletters, material lists, teacher
+training. So the email asks for that, and leads with the exercise rather than the features.
+
+**Subject:** Kostenloses Material für den Unterricht: Tracking sichtbar machen in 10 Minuten
+
+> Hallo [Name],
+>
+> ich bin Lehrer und habe mit TEQneers aus Stuttgart ein kostenloses Werkzeug für den Unterricht zum Thema
+> Datenschutz gebaut: die Browser-Erweiterung „You Are The Product“.
+>
+> Sie zeigt live, welche Firmen beim Surfen zusehen. Auf einer großen Nachrichtenseite sind es oft 20 bis 30.
+> Dazu gehört eine Übung für 10 Minuten: Die Klasse öffnet dieselbe Seite einmal mit „Alle akzeptieren“ und einmal
+> mit „Ablehnen“ und vergleicht, wie viele Firmen jeweils mitlesen. Danach ist die Frage „Wer bezahlt eigentlich
+> für die Seite?“ kein abstraktes Thema mehr.
+>
+> Für Schulen wichtig:
+> - kostenlos, ohne Konto und ohne Server: alle Daten bleiben im Browser
+> - Open Source (GPL), läuft in Chrome, Firefox und Safari, in 14 Sprachen
+> - blockiert nichts, zeigt nur, was sonst unsichtbar passiert
+>
+> Website mit der Übung: https://teqneers.github.io/you-are-the-product/de.html
+>
+> Würde das in Ihre Materialsammlung oder Ihren Newsletter passen? Ich stelle die Erweiterung auch gern in einer
+> Fortbildung oder einem kurzen Videocall vor.
+>
+> Viele Grüße
+> [Name, Schule oder TEQneers, Telefon]
+
 ## 3. Lists on GitHub
 
 Each list has its own contribution rules (`CONTRIBUTING.md`); read them before opening a pull request.
